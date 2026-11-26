@@ -1,6 +1,6 @@
 # Clinora API endpoints
 
-125 endpoints, found in `server.py`. `/api/m/...` = patient & doctor accounts; others = clinic staff, payments, AI and public.
+128 endpoints, found in `server.py`. `/api/m/...` = patient & doctor accounts; others = clinic staff, payments, AI and public.
 
 - **/api/alerts**: `/api/alerts`
 - **/api/appointments**: `/api/appointments`, `/api/appointments/cancel`, `/api/appointments/find`, `/api/appointments/status`
@@ -31,7 +31,9 @@
 - **/api/m/me**: `/api/m/me`
 - **/api/m/notifs**: `/api/m/notifs`, `/api/m/notifs/read`
 - **/api/m/oauth**: `/api/m/oauth/google`
+- **/api/m/page**: `/api/m/page/theme`
 - **/api/m/password**: `/api/m/password`
+- **/api/m/patient**: `/api/m/patient/history`
 - **/api/m/phone**: `/api/m/phone/confirm`, `/api/m/phone/remove`, `/api/m/phone/start`
 - **/api/m/photo**: `/api/m/photo`
 - **/api/m/profile**: `/api/m/profile`
@@ -52,6 +54,7 @@
 - **/api/m/thread**: `/api/m/thread`
 - **/api/m/verify**: `/api/m/verify/submit`
 - **/api/m/video**: `/api/m/video/`, `/api/m/video/delete`, `/api/m/video/moderate`, `/api/m/video/upload`
+- **/api/m/visit**: `/api/m/visit/note`
 - **/api/mcall**: `/api/mcall/decline`, `/api/mcall/incoming`, `/api/mcall/join`, `/api/mcall/poll`, `/api/mcall/ring`, `/api/mcall/send`
 - **/api/medfind**: `/api/medfind`
 - **/api/pay**: `/api/pay/checkout`, `/api/pay/demo_complete`, `/api/pay/info`, `/api/pay/mark_cash`, `/api/pay/paypal-webhook`, `/api/pay/quote`, `/api/pay/razorpay-webhook`, `/api/pay/refund`, `/api/pay/verify`, `/api/pay/webhook`

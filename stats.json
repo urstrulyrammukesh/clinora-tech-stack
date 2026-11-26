@@ -1,23 +1,23 @@
 {
   "lines_by_language": {
-    "Python (server)": 5207,
-    "Python (tests)": 791,
-    "JavaScript": 3114,
-    "CSS": 981,
-    "HTML": 609,
-    "Markdown (docs)": 802,
+    "Python (server)": 5353,
+    "Python (tests)": 840,
+    "JavaScript": 3179,
+    "CSS": 1011,
+    "HTML": 614,
+    "Markdown (docs)": 804,
     "YAML / JSON (config)": 199
   },
-  "code_lines": 10702,
-  "all_lines": 11703,
-  "characters_of_code": 810651,
+  "code_lines": 10997,
+  "all_lines": 12000,
+  "characters_of_code": 835999,
   "database_tables": 33,
-  "sql_statements_in_server": 462,
-  "api_endpoints": 125,
-  "automated_test_groups": 30,
-  "commits": 45,
+  "sql_statements_in_server": 475,
+  "api_endpoints": 128,
+  "automated_test_groups": 33,
+  "commits": 51,
   "first_commit": "2026-11-25",
   "last_commit": "2026-11-26",
-  "python_functions": 235,
-  "javascript_functions": 331
+  "python_functions": 243,
+  "javascript_functions": 337
 }

@@ -1,6 +1,6 @@
 # Build timeline
 
-45 commits from 2026-11-25 to 2026-11-26 (from `git log`).
+51 commits from 2026-11-25 to 2026-11-26 (from `git log`).
 
 | Date | What was added |
 |---|---|
@@ -49,3 +49,9 @@
 | 2026-11-26 | Doctor dashboard (visits, no-show rate, online earnings, ratings, weekly chart) and invite links (doctor links open doctor sign-up, inviter is thanked) |
 | 2026-11-26 | Launch check covers health-records key, WhatsApp and SMS; README lists the new features |
 | 2026-11-26 | Update Clinora: latest features and 33-page company paper |
+| 2026-11-26 | Link to clinora-tech-stack (how Clinora is built) |
+| 2026-11-26 | Faster on phones: light effects by default on phones and slower devices, no blur, animations pause in background tabs, less server polling, images 545/708 KB to 150/121 KB |
+| 2026-11-26 | Phone app interface (installed app only): splash screen, app home with search and quick actions, next visit and reminder, emergency button, bottom tabs |
+| 2026-11-26 | Live queue tracking link (no login, shareable on WhatsApp) and busiest hours/days chart for doctors |
+| 2026-11-26 | Patient history for doctors (EHR lite: visits, diagnoses, medicines, shared reports, private notes) and printable receipts |
+| 2026-11-26 | Doctor page designs: Midnight, Clean, Warm, Royal and Fresh themes for each doctor's public page |
