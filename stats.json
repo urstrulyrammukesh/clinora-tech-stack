@@ -1,0 +1,23 @@
+{
+  "lines_by_language": {
+    "Python (server)": 5207,
+    "Python (tests)": 791,
+    "JavaScript": 3114,
+    "CSS": 981,
+    "HTML": 609,
+    "Markdown (docs)": 802,
+    "YAML / JSON (config)": 199
+  },
+  "code_lines": 10702,
+  "all_lines": 11703,
+  "characters_of_code": 810651,
+  "database_tables": 33,
+  "sql_statements_in_server": 462,
+  "api_endpoints": 125,
+  "automated_test_groups": 30,
+  "commits": 45,
+  "first_commit": "2026-11-25",
+  "last_commit": "2026-11-26",
+  "python_functions": 235,
+  "javascript_functions": 331
+}

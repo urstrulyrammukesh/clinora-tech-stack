@@ -1,0 +1,70 @@
+# Clinora API endpoints
+
+125 endpoints, found in `server.py`. `/api/m/...` = patient & doctor accounts; others = clinic staff, payments, AI and public.
+
+- **/api/alerts**: `/api/alerts`
+- **/api/appointments**: `/api/appointments`, `/api/appointments/cancel`, `/api/appointments/find`, `/api/appointments/status`
+- **/api/auth**: `/api/auth/login`, `/api/auth/logout`, `/api/auth/password`, `/api/auth/setup`
+- **/api/backup**: `/api/backup/file/`, `/api/backup/list`, `/api/backup/now`
+- **/api/call**: `/api/call/join`, `/api/call/poll`, `/api/call/send`
+- **/api/chat**: `/api/chat`
+- **/api/data**: `/api/data`
+- **/api/foodscan**: `/api/foodscan`
+- **/api/i18n**: `/api/i18n`, `/api/i18n/`
+- **/api/listings**: `/api/listings`, `/api/listings/delete`
+- **/api/live**: `/api/live`
+- **/api/m/**: `/api/m/`
+- **/api/m/avatar**: `/api/m/avatar/`
+- **/api/m/block**: `/api/m/block`
+- **/api/m/book**: `/api/m/book`, `/api/m/book/pay`, `/api/m/book/pay/demo`, `/api/m/book/pay/verify`
+- **/api/m/booking**: `/api/m/booking/cancel`, `/api/m/booking/mark`, `/api/m/booking/settings`
+- **/api/m/confirm**: `/api/m/confirm`, `/api/m/confirm/resend`
+- **/api/m/delete**: `/api/m/delete`
+- **/api/m/doc**: `/api/m/doc/stats`
+- **/api/m/family**: `/api/m/family/delete`, `/api/m/family/save`
+- **/api/m/fav**: `/api/m/fav`
+- **/api/m/forgot**: `/api/m/forgot`
+- **/api/m/gallery**: `/api/m/gallery/`, `/api/m/gallery/add`, `/api/m/gallery/delete`
+- **/api/m/invite**: `/api/m/invite`
+- **/api/m/login**: `/api/m/login`
+- **/api/m/logout**: `/api/m/logout`
+- **/api/m/me**: `/api/m/me`
+- **/api/m/notifs**: `/api/m/notifs`, `/api/m/notifs/read`
+- **/api/m/oauth**: `/api/m/oauth/google`
+- **/api/m/password**: `/api/m/password`
+- **/api/m/phone**: `/api/m/phone/confirm`, `/api/m/phone/remove`, `/api/m/phone/start`
+- **/api/m/photo**: `/api/m/photo`
+- **/api/m/profile**: `/api/m/profile`
+- **/api/m/push**: `/api/m/push/subscribe`, `/api/m/push/unsubscribe`
+- **/api/m/queue**: `/api/m/queue/checkin`, `/api/m/queue/next`, `/api/m/queue/skip`, `/api/m/queue/state`, `/api/m/queue/walkin`
+- **/api/m/records**: `/api/m/records/add`, `/api/m/records/delete`, `/api/m/records/share`
+- **/api/m/reminder**: `/api/m/reminder/delete`, `/api/m/reminder/save`, `/api/m/reminder/toggle`
+- **/api/m/report**: `/api/m/report`
+- **/api/m/reset**: `/api/m/reset`
+- **/api/m/review**: `/api/m/review`, `/api/m/review/delete`, `/api/m/review/reply`
+- **/api/m/reviews**: `/api/m/reviews`
+- **/api/m/rx**: `/api/m/rx/get`, `/api/m/rx/write`
+- **/api/m/send**: `/api/m/send`
+- **/api/m/signup**: `/api/m/signup`
+- **/api/m/slots**: `/api/m/slots`
+- **/api/m/status**: `/api/m/status`
+- **/api/m/team**: `/api/m/team/answer`, `/api/m/team/invite`, `/api/m/team/remove`
+- **/api/m/thread**: `/api/m/thread`
+- **/api/m/verify**: `/api/m/verify/submit`
+- **/api/m/video**: `/api/m/video/`, `/api/m/video/delete`, `/api/m/video/moderate`, `/api/m/video/upload`
+- **/api/mcall**: `/api/mcall/decline`, `/api/mcall/incoming`, `/api/mcall/join`, `/api/mcall/poll`, `/api/mcall/ring`, `/api/mcall/send`
+- **/api/medfind**: `/api/medfind`
+- **/api/pay**: `/api/pay/checkout`, `/api/pay/demo_complete`, `/api/pay/info`, `/api/pay/mark_cash`, `/api/pay/paypal-webhook`, `/api/pay/quote`, `/api/pay/razorpay-webhook`, `/api/pay/refund`, `/api/pay/verify`, `/api/pay/webhook`
+- **/api/payout**: `/api/payout/list`, `/api/payout/set`
+- **/api/prices**: `/api/prices`
+- **/api/report**: `/api/report/decide`, `/api/report/list`
+- **/api/reset**: `/api/reset`
+- **/api/rxscan**: `/api/rxscan`
+- **/api/stats**: `/api/stats/chat`, `/api/stats/overview`
+- **/api/status**: `/api/status`
+- **/api/unidocs**: `/api/unidocs`
+- **/api/users**: `/api/users/create`, `/api/users/delete`
+- **/api/verify**: `/api/verify/cert/`, `/api/verify/decide`, `/api/verify/list`
+- **/api/whatsapp**: `/api/whatsapp/webhook`
+
+Server-rendered pages: `/api/m/records/file/(\d+)`, `/doctor/(\d+)(?:-[a-z0-9-]*)?`, `/queue/(\d+)`, `/rx/(\d+)`
