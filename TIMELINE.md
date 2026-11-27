@@ -1,6 +1,6 @@
 # Build timeline
 
-51 commits from 2026-11-25 to 2026-11-26 (from `git log`).
+66 commits from 2026-11-25 to 2026-11-27 (from `git log`).
 
 | Date | What was added |
 |---|---|
@@ -55,3 +55,18 @@
 | 2026-11-26 | Live queue tracking link (no login, shareable on WhatsApp) and busiest hours/days chart for doctors |
 | 2026-11-26 | Patient history for doctors (EHR lite: visits, diagnoses, medicines, shared reports, private notes) and printable receipts |
 | 2026-11-26 | Doctor page designs: Midnight, Clean, Warm, Royal and Fresh themes for each doctor's public page |
+| 2026-11-26 | README: banner, live demo link, badges, how-it-works, architecture and booking diagrams, latest features |
+| 2026-11-26 | Company paper: 34 pages with the live app and clinic tools page |
+| 2026-11-26 | README: real screenshots, interactive 3D logo (STL) and map; animations un-pause on any touch |
+| 2026-11-26 | 3D logo: the cross is one clean solid (no flicker), bolder shape |
+| 2026-11-27 | 3D logo: cross sunk into the tile so no surfaces overlap (fixes dark patches in viewers) |
+| 2026-11-27 | 3D logo opens at a 3/4 angle |
+| 2026-11-27 | Link previews: full-address og:image (WhatsApp/LinkedIn show the picture); hero image downloads once |
+| 2026-11-27 | Security: CodeQL scanning, Dependabot, SECURITY.md; CHANGELOG for v1.0.0 |
+| 2026-11-27 | Security audit 1.1.0: CSP exact-file allow-list, AI chat rate limit, dependency fixes, threat model; anonymous visitor stats; data survives free-hosting deploys; coverage, Bandit and pip-audit in CI; demo GIF, templates, CONTRIBUTING |
+| 2026-11-27 | Translate the visitor statistics panel into all 8 built-in languages (closes #4) |
+| 2026-11-27 | Merge pull request #7 from urstrulyrammukesh/translate-visitor-stats |
+| 2026-11-27 | Two-factor login for clinic staff (closes #6) |
+| 2026-11-27 | Merge pull request #8 from urstrulyrammukesh/admin-2fa |
+| 2026-11-27 | Map: exact GPS + accuracy circle, follow me with compass, routes with travel times, live location sharing, search by doctor/hospital name |
+| 2026-11-27 | Merge pull request #9 from urstrulyrammukesh/map-upgrade |

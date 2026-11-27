@@ -1,6 +1,6 @@
 # Clinora database (SQLite)
 
-33 tables:
+35 tables:
 
 - `alerts`
 - `appointments`
@@ -14,6 +14,7 @@
 - `gallery`
 - `listings`
 - `live`
+- `live_shares`
 - `member_sessions`
 - `members`
 - `messages`
@@ -34,4 +35,5 @@
 - `users`
 - `verifications`
 - `videos`
+- `visits`
 - `wa_threads`

@@ -1,18 +1,19 @@
 # Clinora API endpoints
 
-128 endpoints, found in `server.py`. `/api/m/...` = patient & doctor accounts; others = clinic staff, payments, AI and public.
+139 endpoints, found in `server.py`. `/api/m/...` = patient & doctor accounts; others = clinic staff, payments, AI and public.
 
 - **/api/alerts**: `/api/alerts`
 - **/api/appointments**: `/api/appointments`, `/api/appointments/cancel`, `/api/appointments/find`, `/api/appointments/status`
-- **/api/auth**: `/api/auth/login`, `/api/auth/logout`, `/api/auth/password`, `/api/auth/setup`
+- **/api/auth**: `/api/auth/2fa/disable`, `/api/auth/2fa/enable`, `/api/auth/2fa/recovery`, `/api/auth/2fa/setup`, `/api/auth/2fa/status`, `/api/auth/login`, `/api/auth/logout`, `/api/auth/password`, `/api/auth/setup`
 - **/api/backup**: `/api/backup/file/`, `/api/backup/list`, `/api/backup/now`
 - **/api/call**: `/api/call/join`, `/api/call/poll`, `/api/call/send`
 - **/api/chat**: `/api/chat`
 - **/api/data**: `/api/data`
 - **/api/foodscan**: `/api/foodscan`
+- **/api/hit**: `/api/hit`
 - **/api/i18n**: `/api/i18n`, `/api/i18n/`
 - **/api/listings**: `/api/listings`, `/api/listings/delete`
-- **/api/live**: `/api/live`
+- **/api/live**: `/api/live`, `/api/live/start`, `/api/live/stop`, `/api/live/update`, `/api/live/v/`
 - **/api/m/**: `/api/m/`
 - **/api/m/avatar**: `/api/m/avatar/`
 - **/api/m/block**: `/api/m/block`
@@ -66,7 +67,7 @@
 - **/api/stats**: `/api/stats/chat`, `/api/stats/overview`
 - **/api/status**: `/api/status`
 - **/api/unidocs**: `/api/unidocs`
-- **/api/users**: `/api/users/create`, `/api/users/delete`
+- **/api/users**: `/api/users/2fa-reset`, `/api/users/create`, `/api/users/delete`
 - **/api/verify**: `/api/verify/cert/`, `/api/verify/decide`, `/api/verify/list`
 - **/api/whatsapp**: `/api/whatsapp/webhook`
 
